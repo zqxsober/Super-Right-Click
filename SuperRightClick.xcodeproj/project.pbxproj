@@ -1,0 +1,479 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		448608692C64DAB0A6FD7A09 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 666D5D85A5FEC462E64454C1 /* Assets.xcassets */; };
+		55982C742335A66BE1B27B73 /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 467458242E1791C63606E447 /* FinderSync.framework */; };
+		56C12F5E0680F7E3D54BAB0F /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 467458242E1791C63606E447 /* FinderSync.framework */; };
+		65F1884320660CD2CBB0492D /* SuperRightClickApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C23627FE7235C90894BB917 /* SuperRightClickApp.swift */; };
+		6E485299E0EAC85EBDABA173 /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA75DB5D67BD4DE3E6FED5A /* FinderSync.swift */; };
+		A0D4665F8EE7BCBD9D80819C /* SuperRightClickFinderSync.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6F866B2B2A3EE39C97335F00 /* SuperRightClickFinderSync.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F1256F202C635219A62ED490 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB058B45A7F112A4F4F4F4 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		79B9AA35C48BAB9C1A6F073D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A3609069B10852918E5C7CDA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9CFDE8F8F4E811B4668C12E5;
+			remoteInfo = SuperRightClickFinderSync;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E57CB6AC5E6EA3C4A5E1BCEC /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A0D4665F8EE7BCBD9D80819C /* SuperRightClickFinderSync.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		10564216BA454923EC70655B /* SuperRightClick.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SuperRightClick.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		467458242E1791C63606E447 /* FinderSync.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FinderSync.framework; path = System/Library/Frameworks/FinderSync.framework; sourceTree = SDKROOT; };
+		666D5D85A5FEC462E64454C1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		68030DF8ACE3FC4570CA94F1 /* SuperRightClick.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SuperRightClick.entitlements; sourceTree = "<group>"; };
+		6C23627FE7235C90894BB917 /* SuperRightClickApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperRightClickApp.swift; sourceTree = "<group>"; };
+		6F866B2B2A3EE39C97335F00 /* SuperRightClickFinderSync.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SuperRightClickFinderSync.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7AAD1256D1293D218F0B8DA2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		84CB058B45A7F112A4F4F4F4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AB31788BACF5DC95588790E5 /* SuperRightClickFinderSync.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SuperRightClickFinderSync.entitlements; sourceTree = "<group>"; };
+		BDCB11CDCBBE38B3FEE7B7DB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DAA75DB5D67BD4DE3E6FED5A /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6779D1621E7B44E25AFB53B2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56C12F5E0680F7E3D54BAB0F /* FinderSync.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD640EC647E558A1D25A970C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55982C742335A66BE1B27B73 /* FinderSync.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		148133B8E6BE62A24DC877BD /* SuperRightClickFinderSync */ = {
+			isa = PBXGroup;
+			children = (
+				DAA75DB5D67BD4DE3E6FED5A /* FinderSync.swift */,
+				7AAD1256D1293D218F0B8DA2 /* Info.plist */,
+				AB31788BACF5DC95588790E5 /* SuperRightClickFinderSync.entitlements */,
+			);
+			path = SuperRightClickFinderSync;
+			sourceTree = "<group>";
+		};
+		160AFF18E48B44AB92E08ACC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				10564216BA454923EC70655B /* SuperRightClick.app */,
+				6F866B2B2A3EE39C97335F00 /* SuperRightClickFinderSync.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1C066F11F8E1BA0EFD532910 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				467458242E1791C63606E447 /* FinderSync.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D78029C3C26F66899F5094F0 = {
+			isa = PBXGroup;
+			children = (
+				DEAD14195159F080C3B36860 /* SuperRightClick */,
+				148133B8E6BE62A24DC877BD /* SuperRightClickFinderSync */,
+				1C066F11F8E1BA0EFD532910 /* Frameworks */,
+				160AFF18E48B44AB92E08ACC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DEAD14195159F080C3B36860 /* SuperRightClick */ = {
+			isa = PBXGroup;
+			children = (
+				666D5D85A5FEC462E64454C1 /* Assets.xcassets */,
+				84CB058B45A7F112A4F4F4F4 /* ContentView.swift */,
+				BDCB11CDCBBE38B3FEE7B7DB /* Info.plist */,
+				68030DF8ACE3FC4570CA94F1 /* SuperRightClick.entitlements */,
+				6C23627FE7235C90894BB917 /* SuperRightClickApp.swift */,
+			);
+			path = SuperRightClick;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9CFDE8F8F4E811B4668C12E5 /* SuperRightClickFinderSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7384B2E31A9860A9BCF4E4A0 /* Build configuration list for PBXNativeTarget "SuperRightClickFinderSync" */;
+			buildPhases = (
+				A5FA2E43DE098ED3199A231C /* Sources */,
+				6779D1621E7B44E25AFB53B2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SuperRightClickFinderSync;
+			packageProductDependencies = (
+			);
+			productName = SuperRightClickFinderSync;
+			productReference = 6F866B2B2A3EE39C97335F00 /* SuperRightClickFinderSync.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F29AFB60195C2F431594FDD9 /* SuperRightClick */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAA073BBB79E27B261400B8C /* Build configuration list for PBXNativeTarget "SuperRightClick" */;
+			buildPhases = (
+				68C93986791EDE9330F38C0A /* Sources */,
+				C4EA5B06930E2A97309E6CD6 /* Resources */,
+				BD640EC647E558A1D25A970C /* Frameworks */,
+				E57CB6AC5E6EA3C4A5E1BCEC /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C6059928A5F4EF5C6B330F5A /* PBXTargetDependency */,
+			);
+			name = SuperRightClick;
+			packageProductDependencies = (
+			);
+			productName = SuperRightClick;
+			productReference = 10564216BA454923EC70655B /* SuperRightClick.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A3609069B10852918E5C7CDA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9CFDE8F8F4E811B4668C12E5 = {
+						ProvisioningStyle = Automatic;
+					};
+					F29AFB60195C2F431594FDD9 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2BCA93CA109BCBC25F6FBDA7 /* Build configuration list for PBXProject "SuperRightClick" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = D78029C3C26F66899F5094F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 160AFF18E48B44AB92E08ACC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F29AFB60195C2F431594FDD9 /* SuperRightClick */,
+				9CFDE8F8F4E811B4668C12E5 /* SuperRightClickFinderSync */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C4EA5B06930E2A97309E6CD6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				448608692C64DAB0A6FD7A09 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		68C93986791EDE9330F38C0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1256F202C635219A62ED490 /* ContentView.swift in Sources */,
+				65F1884320660CD2CBB0492D /* SuperRightClickApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A5FA2E43DE098ED3199A231C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E485299E0EAC85EBDABA173 /* FinderSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C6059928A5F4EF5C6B330F5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9CFDE8F8F4E811B4668C12E5 /* SuperRightClickFinderSync */;
+			targetProxy = 79B9AA35C48BAB9C1A6F073D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		13D11DCB249595C0328C054E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SuperRightClick/SuperRightClick.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENTITLEMENTS_REQUIRED = YES;
+				INFOPLIST_FILE = SuperRightClick/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zqxsober.SuperRightClick;
+				PRODUCT_NAME = "Super Right Click";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8196B226D73E842AE886DD26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SuperRightClickFinderSync/SuperRightClickFinderSync.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				ENTITLEMENTS_REQUIRED = YES;
+				INFOPLIST_FILE = SuperRightClickFinderSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zqxsober.SuperRightClick.FinderSync;
+				PRODUCT_NAME = SuperRightClickFinderSync;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8D15DBA3A5C82BA5B303BF06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B9A704D7A1E7B4973C429D1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SuperRightClick/SuperRightClick.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENTITLEMENTS_REQUIRED = YES;
+				INFOPLIST_FILE = SuperRightClick/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zqxsober.SuperRightClick;
+				PRODUCT_NAME = "Super Right Click";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		BFCDD3978F4B3BA36653B3D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CDDB841EBA8EB94126FE026B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SuperRightClickFinderSync/SuperRightClickFinderSync.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				ENTITLEMENTS_REQUIRED = YES;
+				INFOPLIST_FILE = SuperRightClickFinderSync/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zqxsober.SuperRightClick.FinderSync;
+				PRODUCT_NAME = SuperRightClickFinderSync;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2BCA93CA109BCBC25F6FBDA7 /* Build configuration list for PBXProject "SuperRightClick" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D15DBA3A5C82BA5B303BF06 /* Debug */,
+				BFCDD3978F4B3BA36653B3D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7384B2E31A9860A9BCF4E4A0 /* Build configuration list for PBXNativeTarget "SuperRightClickFinderSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDDB841EBA8EB94126FE026B /* Debug */,
+				8196B226D73E842AE886DD26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DAA073BBB79E27B261400B8C /* Build configuration list for PBXNativeTarget "SuperRightClick" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9A704D7A1E7B4973C429D1B /* Debug */,
+				13D11DCB249595C0328C054E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A3609069B10852918E5C7CDA /* Project object */;
+}

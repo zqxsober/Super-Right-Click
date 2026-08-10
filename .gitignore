@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+dist/
+*.app
+*.appex
+*.dSYM/
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Codex local workspace metadata
+.codex/
