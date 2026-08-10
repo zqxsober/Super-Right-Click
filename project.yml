@@ -17,6 +17,7 @@ targets:
     platform: macOS
     sources:
       - path: SuperRightClick
+      - path: Shared
     resources:
       - path: SuperRightClick/Assets.xcassets
     dependencies:
@@ -39,6 +40,7 @@ targets:
     platform: macOS
     sources:
       - path: SuperRightClickFinderSync
+      - path: Shared
     dependencies:
       - sdk: FinderSync.framework
     settings:

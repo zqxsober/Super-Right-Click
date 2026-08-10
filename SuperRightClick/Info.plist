@@ -4,6 +4,8 @@
 <dict>
 	<key>CFBundleDisplayName</key>
 	<string>Super Right Click</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.zqxsober.SuperRightClick</string>
 	<key>CFBundleName</key>
@@ -12,6 +14,40 @@
 	<string>1.0</string>
 	<key>CFBundleVersion</key>
 	<string>1</string>
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<key>NSMessage</key>
+			<string>openWithService</string>
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>Super Right Click 打开于</string>
+			</dict>
+			<key>NSPortName</key>
+			<string>com.zqxsober.SuperRightClick</string>
+			<key>NSSendTypes</key>
+			<array>
+				<string>public.file-url</string>
+				<string>NSFilenamesPboardType</string>
+			</array>
+			<key>NSSendFileTypes</key>
+			<array>
+				<string>public.item</string>
+				<string>public.folder</string>
+				<string>public.data</string>
+			</array>
+			<key>NSRequiredContext</key>
+			<dict>
+				<key>NSApplicationIdentifier</key>
+				<string>com.apple.finder</string>
+			</dict>
+			<key>NSServiceDescription</key>
+			<string>从 Finder 将路径交给 Super Right Click 打开</string>
+			<key>NSUserData</key>
+			<string>open-with-candidate</string>
+		</dict>
+	</array>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.utilities</string>
 	<key>LSMinimumSystemVersion</key>
