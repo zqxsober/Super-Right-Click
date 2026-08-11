@@ -7,12 +7,20 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		10F3C3D29133B4207C656C42 /* OpenWithCandidate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DA7F6BB060F19628EA9E5E /* OpenWithCandidate.swift */; };
+		13A9C8B1E29D2264A5AC9954 /* OpenWithService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F600F1F220C181B73E152AC /* OpenWithService.swift */; };
 		448608692C64DAB0A6FD7A09 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 666D5D85A5FEC462E64454C1 /* Assets.xcassets */; };
+		525254BEE16556B023CCC863 /* OpenWithCandidate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DA7F6BB060F19628EA9E5E /* OpenWithCandidate.swift */; };
 		55982C742335A66BE1B27B73 /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 467458242E1791C63606E447 /* FinderSync.framework */; };
 		56C12F5E0680F7E3D54BAB0F /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 467458242E1791C63606E447 /* FinderSync.framework */; };
 		65F1884320660CD2CBB0492D /* SuperRightClickApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C23627FE7235C90894BB917 /* SuperRightClickApp.swift */; };
 		6E485299E0EAC85EBDABA173 /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA75DB5D67BD4DE3E6FED5A /* FinderSync.swift */; };
+		715FF486878EC4F61A15D537 /* FeatureOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C360739FA9FCE551DD50ECEC /* FeatureOverviewView.swift */; };
+		87AFE0E13FC9F06C3C233113 /* OpenWithServiceProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C94CF7F379F0D792DD14FBD /* OpenWithServiceProvider.swift */; };
 		A0D4665F8EE7BCBD9D80819C /* SuperRightClickFinderSync.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6F866B2B2A3EE39C97335F00 /* SuperRightClickFinderSync.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A5431B6F71BBACA704AFD07D /* SuperRightClickAppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC5C012C70793E20EBAE74CD /* SuperRightClickAppDelegate.swift */; };
+		B6F365899DCA2EE01C5324D2 /* OpenWithCandidatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8902E2542C6AE9B4E0DD7022 /* OpenWithCandidatesView.swift */; };
+		E33D89E8ECFFF8E8422C6F48 /* OpenWithService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F600F1F220C181B73E152AC /* OpenWithService.swift */; };
 		F1256F202C635219A62ED490 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CB058B45A7F112A4F4F4F4 /* ContentView.swift */; };
 /* End PBXBuildFile section */
 
@@ -43,14 +51,20 @@
 /* Begin PBXFileReference section */
 		10564216BA454923EC70655B /* SuperRightClick.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SuperRightClick.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		467458242E1791C63606E447 /* FinderSync.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FinderSync.framework; path = System/Library/Frameworks/FinderSync.framework; sourceTree = SDKROOT; };
+		60DA7F6BB060F19628EA9E5E /* OpenWithCandidate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWithCandidate.swift; sourceTree = "<group>"; };
 		666D5D85A5FEC462E64454C1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		68030DF8ACE3FC4570CA94F1 /* SuperRightClick.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SuperRightClick.entitlements; sourceTree = "<group>"; };
 		6C23627FE7235C90894BB917 /* SuperRightClickApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperRightClickApp.swift; sourceTree = "<group>"; };
+		6F600F1F220C181B73E152AC /* OpenWithService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWithService.swift; sourceTree = "<group>"; };
 		6F866B2B2A3EE39C97335F00 /* SuperRightClickFinderSync.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SuperRightClickFinderSync.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		7AAD1256D1293D218F0B8DA2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		84CB058B45A7F112A4F4F4F4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8902E2542C6AE9B4E0DD7022 /* OpenWithCandidatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWithCandidatesView.swift; sourceTree = "<group>"; };
+		8C94CF7F379F0D792DD14FBD /* OpenWithServiceProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWithServiceProvider.swift; sourceTree = "<group>"; };
 		AB31788BACF5DC95588790E5 /* SuperRightClickFinderSync.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SuperRightClickFinderSync.entitlements; sourceTree = "<group>"; };
 		BDCB11CDCBBE38B3FEE7B7DB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C360739FA9FCE551DD50ECEC /* FeatureOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureOverviewView.swift; sourceTree = "<group>"; };
+		CC5C012C70793E20EBAE74CD /* SuperRightClickAppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperRightClickAppDelegate.swift; sourceTree = "<group>"; };
 		DAA75DB5D67BD4DE3E6FED5A /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -101,9 +115,19 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		9C0A93F946D008F49930F825 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				60DA7F6BB060F19628EA9E5E /* OpenWithCandidate.swift */,
+				6F600F1F220C181B73E152AC /* OpenWithService.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
 		D78029C3C26F66899F5094F0 = {
 			isa = PBXGroup;
 			children = (
+				9C0A93F946D008F49930F825 /* Shared */,
 				DEAD14195159F080C3B36860 /* SuperRightClick */,
 				148133B8E6BE62A24DC877BD /* SuperRightClickFinderSync */,
 				1C066F11F8E1BA0EFD532910 /* Frameworks */,
@@ -116,9 +140,13 @@
 			children = (
 				666D5D85A5FEC462E64454C1 /* Assets.xcassets */,
 				84CB058B45A7F112A4F4F4F4 /* ContentView.swift */,
+				C360739FA9FCE551DD50ECEC /* FeatureOverviewView.swift */,
 				BDCB11CDCBBE38B3FEE7B7DB /* Info.plist */,
+				8902E2542C6AE9B4E0DD7022 /* OpenWithCandidatesView.swift */,
+				8C94CF7F379F0D792DD14FBD /* OpenWithServiceProvider.swift */,
 				68030DF8ACE3FC4570CA94F1 /* SuperRightClick.entitlements */,
 				6C23627FE7235C90894BB917 /* SuperRightClickApp.swift */,
+				CC5C012C70793E20EBAE74CD /* SuperRightClickAppDelegate.swift */,
 			);
 			path = SuperRightClick;
 			sourceTree = "<group>";
@@ -219,7 +247,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				F1256F202C635219A62ED490 /* ContentView.swift in Sources */,
+				715FF486878EC4F61A15D537 /* FeatureOverviewView.swift in Sources */,
+				10F3C3D29133B4207C656C42 /* OpenWithCandidate.swift in Sources */,
+				B6F365899DCA2EE01C5324D2 /* OpenWithCandidatesView.swift in Sources */,
+				E33D89E8ECFFF8E8422C6F48 /* OpenWithService.swift in Sources */,
+				87AFE0E13FC9F06C3C233113 /* OpenWithServiceProvider.swift in Sources */,
 				65F1884320660CD2CBB0492D /* SuperRightClickApp.swift in Sources */,
+				A5431B6F71BBACA704AFD07D /* SuperRightClickAppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -228,6 +262,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				6E485299E0EAC85EBDABA173 /* FinderSync.swift in Sources */,
+				525254BEE16556B023CCC863 /* OpenWithCandidate.swift in Sources */,
+				13A9C8B1E29D2264A5AC9954 /* OpenWithService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
